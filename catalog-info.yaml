@@ -1,0 +1,20 @@
+# Registers this repo in the Backstage software catalog.
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: meal-planner
+  title: Weekly Meal Planner
+  description: Mobile-first client-side web app for weekly dinner planning, recipes, kitchen inventory and shopping lists.
+  annotations:
+    github.com/project-slug: m-ujifusa/meal-planner
+  tags: [javascript]
+  links:
+    # No workflow yet: points at the Actions tab. Replace with the deploy workflow when one exists.
+    - url: https://github.com/m-ujifusa/meal-planner/actions
+      title: GitHub Actions
+      icon: github
+spec:
+  type: website
+  lifecycle: experimental
+  owner: group:team-web
+  system: consumer-web
